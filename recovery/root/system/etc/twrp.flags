@@ -3,7 +3,7 @@
 system		/system		f2fs						wait,logical,first_stage_mount
 system_dlkm	/system_dlkm	f2fs					wait,logical,first_stage_mount
 vendor		/vendor		f2fs						wait,logical,first_stage_mount
-vendor_dlmm	/vendor_dlkm	f2fs					wait,logical,first_stage_mount
+vendor_dlkm	/vendor_dlkm	f2fs					wait,logical,first_stage_mount
 product		/product	f2fs						wait,logical,first_stage_mount
 odm		/odm		f2fs						wait,logical,first_stage_mount
 
@@ -11,7 +11,7 @@ odm		/odm		f2fs						wait,logical,first_stage_mount
 system		/system		ext4						wait,logical,first_stage_mount
 system_dlkm	/system_dlkm	ext4					wait,logical,first_stage_mount
 vendor		/vendor		ext4						wait,logical,first_stage_mount
-vendor_dlmm	/vendor_dlkm	ext4					wait,logical,first_stage_mount
+vendor_dlkm	/vendor_dlkm	ext4					wait,logical,first_stage_mount
 product		/product	ext4						wait,logical,first_stage_mount
 odm		/odm		ext4						wait,logical,first_stage_mount
 
@@ -19,7 +19,7 @@ odm		/odm		ext4						wait,logical,first_stage_mount
 system		/system		erofs						wait,logical,first_stage_mount
 system_dlkm	/system_dlkm	erofs					wait,logical,first_stage_mount
 vendor		/vendor		erofs						wait,logical,first_stage_mount
-vendor_dlmm	/vendor_dlkm	erofs					wait,logical,first_stage_mount
+vendor_dlkm	/vendor_dlkm	erofs					wait,logical,first_stage_mount
 product		/product	erofs						wait,logical,first_stage_mount
 odm		/odm		erofs						wait,logical,first_stage_mount
 
