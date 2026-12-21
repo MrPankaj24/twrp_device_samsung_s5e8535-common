@@ -24,8 +24,9 @@ PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.0-impl-mock \
     fastbootd
 
-# EROFS utils
+# EROFS utils & logd task profiles (needed when AERA_INCLUDE_CRYPTO is unset)
 PRODUCT_PACKAGES += \
     mkfs.erofs.recovery \
     dump.erofs.recovery \
-    fsck.erofs.recovery
+    fsck.erofs.recovery \
+    task_profiles.json
