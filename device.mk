@@ -21,7 +21,7 @@ TARGET_S5E8535_COMMON := true
 
 # fastbootd
 PRODUCT_PACKAGES += \
-    android.hardware.fastboot@1.0-impl-mock \
+    android.hardware.fastboot@1.1-impl-mock \
     fastbootd
 
 # EROFS utils & logd task profiles (needed when AERA_INCLUDE_CRYPTO is unset)
