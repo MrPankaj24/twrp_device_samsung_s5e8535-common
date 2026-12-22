@@ -1,11 +1,30 @@
+on init
+    setprop wifi.interface wlan0
+
 on property:sys.aera.wlan.up=1
     setprop sys.aera.wlan.up 0
     mkdir /tmp/recovery 0777 root root
     mkdir /tmp/recovery/sockets 0777 root root
+    start wlbtd
+    start macloader
     start wpa_supplicant
 
 on property:sys.aera.wlan.up=0
     stop wpa_supplicant
+    stop wlbtd
+
+service wlbtd /vendor/bin/wlbtd
+    user root
+    group root wifi inet
+    disabled
+    seclabel u:r:recovery:s0
+
+service macloader /vendor/bin/hw/macloader
+    user root
+    group root wifi inet net_raw net_admin
+    disabled
+    oneshot
+    seclabel u:r:recovery:s0
 
 service wpa_supplicant /system/bin/wpa_supplicant -Dnl80211 -iwlan0 -dd -O/tmp/recovery/sockets -c/vendor/etc/wifi/wpa_supplicant.conf
     user root
