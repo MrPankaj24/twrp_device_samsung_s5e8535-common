@@ -33,3 +33,7 @@ PRODUCT_PACKAGES += \
     dump.erofs.recovery \
     fsck.erofs.recovery \
     task_profiles.json
+
+# Use cold reboot (reboot,fastboot) for fastbootd instead of live-switch
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.aera.fastbootd_reboot=1
