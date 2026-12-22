@@ -8,5 +8,7 @@ on property:sys.aera.wlan.up=0
     stop wpa_supplicant
 
 service wpa_supplicant /system/bin/wpa_supplicant -Dnl80211 -iwlan0 -dd -O/tmp/recovery/sockets -c/vendor/etc/wifi/wpa_supplicant.conf
+    user root
+    group root wifi inet
     disabled
     seclabel u:r:recovery:s0
