@@ -1,0 +1,14 @@
+on property:sys.aera.wlan.up=1
+    mkdir /tmp/recovery 0770 root root
+    mkdir /tmp/recovery/sockets 0770 root root
+    start wpa_supplicant
+
+on property:sys.aera.wlan.up=0
+    stop wpa_supplicant
+
+service wpa_supplicant /system/bin/wpa_supplicant -iwlan0 -Dnl80211 -c/vendor/etc/wifi/wpa_supplicant.conf -O/tmp/recovery/sockets -dd
+    user root
+    group root wifi inet
+    seclabel u:r:recovery:s0
+    disabled
+    oneshot
