@@ -23,6 +23,7 @@ on late-init
     setprop sys.usb.config adb
 
 on boot
+    start aera-thermal-guard
 
 on fs
     wait /dev/block/platform/13500000.ufs
@@ -41,3 +42,10 @@ service watchdogd /system/bin/watchdogd 10 20
     class core
     oneshot
     seclabel u:r:watchdogd:s0
+
+service aera-thermal-guard /system/bin/aera_thermal_guard
+    class core
+    user root
+    group root
+    disabled
+    seclabel u:r:recovery:s0

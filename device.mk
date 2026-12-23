@@ -38,3 +38,8 @@ PRODUCT_PACKAGES += \
 # Use cold reboot (reboot,fastboot) for fastbootd instead of live-switch
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.aera.fastbootd_reboot=1
+
+# ThermalGuard daemon
+PRODUCT_SOONG_NAMESPACES += device/samsung/s5e8535-common
+PRODUCT_PACKAGES += \
+    aera_thermal_guard
