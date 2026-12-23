@@ -1,0 +1,5 @@
+<manifest version="8.0" type="device" target-level="202404">
+    <sepolicy>
+        <version>202404</version>
+    </sepolicy>
+</manifest>
