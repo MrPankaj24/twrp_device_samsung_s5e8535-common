@@ -32,7 +32,8 @@ PRODUCT_PACKAGES += \
     mkfs.erofs.recovery \
     dump.erofs.recovery \
     fsck.erofs.recovery \
-    task_profiles.json
+    task_profiles.json \
+    android.hardware.security.secureclock-V1-ndk
 
 # Use cold reboot (reboot,fastboot) for fastbootd instead of live-switch
 PRODUCT_PROPERTY_OVERRIDES += \

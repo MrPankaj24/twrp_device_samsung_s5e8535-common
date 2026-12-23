@@ -1,5 +1,7 @@
 on init
     setprop wifi.interface wlan0
+    mkdir /vendor/etc 0755 root root
+    symlink /vendor/firmware/wifi /vendor/etc/wifi
 
 on property:sys.aera.wlan.up=1
     setprop sys.aera.wlan.up 0
