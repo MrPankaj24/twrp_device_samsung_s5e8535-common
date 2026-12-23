@@ -100,8 +100,8 @@ TARGET_COPY_OUT_VENDOR := vendor
 
 AB_OTA_UPDATER := false
 
-# Use LZ4 ramdisk compression (CONFIG_RD_LZ4=y confirmed in m14x_defconfig)
-BOARD_RAMDISK_USE_LZ4 := true
+# Use GZIP ramdisk compression (CONFIG_RD_GZIP=y in m14x_defconfig) to fit Wi-Fi firmware under 96MB
+# BOARD_RAMDISK_USE_LZ4 := true
 
 # Android Verified Boot
 BOARD_AVB_ENABLE := true
