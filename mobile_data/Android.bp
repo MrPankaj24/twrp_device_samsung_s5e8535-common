@@ -1,0 +1,23 @@
+// Copyright (C) 2026 AERA Recovery Project contributors
+// SPDX-License-Identifier: Apache-2.0
+
+cc_binary {
+    name: "aera-cellular-provider",
+    recovery: true,
+    srcs: ["exynos_daemon.cpp"],
+    include_dirs: ["bootable/recovery"],
+    cpp_std: "c++17",
+    rtti: false,
+    cppflags: ["-fexceptions"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+    static_libs: ["libjsoncpp"],
+    shared_libs: [
+        "libcutils",
+        "libcrypto",
+        "libtinyxml2",
+    ],
+}

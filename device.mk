@@ -39,7 +39,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.aera.fastbootd_reboot=1
 
-# ThermalGuard daemon
+# ThermalGuard & Exynos mobile data provider
 PRODUCT_SOONG_NAMESPACES += device/samsung/s5e8535-common
 PRODUCT_PACKAGES += \
-    aera_thermal_guard
+    aera_thermal_guard \
+    aera-cellular-provider
