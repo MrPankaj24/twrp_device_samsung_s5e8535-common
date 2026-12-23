@@ -5,6 +5,7 @@ on property:sys.aera.wlan.up=1
     setprop sys.aera.wlan.up 0
     mkdir /tmp/recovery 0777 root root
     mkdir /tmp/recovery/sockets 0777 root root
+    exec - root root -- /system/bin/sh -c "ifconfig wlan0 hw ether 02:00:0f:11:22:33; ifconfig wlan0 up"
     start wlbtd
     start macloader
     start wpa_supplicant
